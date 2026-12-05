@@ -4,8 +4,7 @@
 
 **Prostasía CASTA (Chronology Assembly & Source-Tagging Assistant)**: a bounded, AI-enabled prototype that turns a personal-injury case file into a **source-cited, human-approved chronology**. It implements the **Document Intelligence Agentic AI Pipeline** pattern.
 
-[![CI](https://github.com/OWNER/prostasia-casta/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/prostasia-casta/actions)
-![python](https://img.shields.io/badge/python-3.10%2B-blue) ![deps](https://img.shields.io/badge/dependencies-none-brightgreen) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+[[![CI](https://github.com/Mishtheartman/Final-project-CEN4010.git)
 
 > Course project (CEN4010, Assignment 2). **Synthetic data only. Not legal advice. Not for real client data.**
 
