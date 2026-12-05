@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prostasia-casta"
+version = "0.1.0"
+description = "CASTA: case timelines you can trust - every entry sourced, every decision human (CEN4010 bounded prototype)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []          # standard library only, by design (see docs/04-design-decisions.md D-09)
+
+[project.scripts]
+casta = "casta.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["casta*"]
