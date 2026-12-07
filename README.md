@@ -39,14 +39,16 @@ python3 -m casta demo          # full scripted end-to-end run
 python3 -m unittest discover -s tests -v   # 66 tests
 ```
 (`make demo` / `make test` are equivalent shortcuts.) Optional: `pip install -e .` gives a `casta` command.
+### AI assistant : primary CLAUDE for the majority correction and guidance with advice from gemni 
+###  demo result
+18 candidate events -> For paralegal.demo of D-0001, with file Ex1 with class other it ran as status extracted
+with only one entry.
 
-### Expected demo result
-18 candidate events -> 13 DRAFT, 4 ESCALATED, 1 BLOCKED; 3 document-level findings (missing file, undated note, prompt injection); scripted review approves 13, rejects 3, parks 1 as a question; export writes 13 cited rows; a stand-in attorney accepts the chronology; audit chain verifies (51 entries). Output goes to `output/demo/`.
 
 ## Prerequisites
 - **Python 3.10 or newer** (`python3 --version`). Nothing else: no packages, no database, no network.
 - A terminal. Works on macOS, Linux and Windows (use `py -3` or `python` where `python3` is not defined).
-- Optional: a GitHub account to view CI results; an Anthropic API key only if you choose the optional LLM extractor.
+.
 
 ## Sample data and authorized-data guidance
 - A complete **synthetic** case ships in `data/synthetic/case-001/` (10 fictional documents, including failure and adversarial cases). It contains no real person, provider or claim.
