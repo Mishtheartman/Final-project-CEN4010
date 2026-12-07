@@ -112,7 +112,7 @@ Fault, causation, damages, valuation, negotiation, conflict-of-interest, and cli
 ## Links
 | Item | Link |
 |---|---|
-| Repository | https://github.com/OWNER/prostasia-casta *(replace OWNER with your GitHub username)* |
+| Repository | https://github.com/Mishtheartman/Final-project-CEN4010.git |
 | Solution Design Report (PDF) | *(add link or file path once submitted)* |
 | Demonstration | Local run path: [docs/09-demonstration-guide.md](docs/09-demonstration-guide.md); recorded demo: *(add link)* |
 | CI | `.github/workflows/ci.yml` (Python 3.10, 3.11, 3.12) |
