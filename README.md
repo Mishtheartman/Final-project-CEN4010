@@ -77,15 +77,7 @@ In the interactive review, `a` approves, `e` edits, `r` rejects, `?` parks an en
 | `confidence_threshold` | 0.7 | Below this, an event is escalated |
 | `conflict_similarity` | 0.6 | Token-overlap threshold for cross-document conflict detection |
 | `allowed_origins` | synthetic, public, authorized | Manifest `origin` values accepted; anything else refuses the case |
-| `llm_model`, `llm_max_tokens`, `llm_timeout_s` | `claude-sonnet-5-5`, 4000, 60 | Only used by the optional LLM extractor |
 
-### Optional LLM extractor (off by default)
-```bash
-cp .env.example .env     # then export the variables (the app does not read .env itself)
-export CASTA_ALLOW_EXTERNAL_LLM=1 ANTHROPIC_API_KEY=...
-python3 -m casta run --case data/synthetic/case-001 --provider llm
-```
-Page text is sent to the Anthropic API, so use synthetic/public/authorized data only. The model's output goes through the same verification as the rule-based path; fabricated quotes are blocked. **This path is tested offline with a fake transport and has not been exercised against the live API in this repo's validation.**
 
 ## Repository layout
 ```
